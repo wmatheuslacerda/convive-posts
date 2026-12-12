@@ -1,0 +1,14 @@
+{
+  "_obs": "@ do Instagram dos concorrentes monitorados. Mavra, Atendente.ai e Agendai não tinham Instagram ligado ao site (nov/2026). Para incluir/remover, edite esta lista.",
+  "perfis": [
+    {"nome": "Kommo", "usuario": "kommobrasil"},
+    {"nome": "BotConversa", "usuario": "botconversa"},
+    {"nome": "Cloudia", "usuario": "cloudiabot"},
+    {"nome": "WATI", "usuario": "wati_io"},
+    {"nome": "GPT Maker", "usuario": "gptmaker"},
+    {"nome": "KivoHub", "usuario": "kivohub.ai"},
+    {"nome": "EncadeIA", "usuario": "encade.ia"},
+    {"nome": "Zenda.bot", "usuario": "zenda.bot"},
+    {"nome": "Assistente Smart", "usuario": "assistentesmart"}
+  ]
+}
